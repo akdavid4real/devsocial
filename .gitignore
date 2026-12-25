@@ -105,3 +105,10 @@ ngrok.exe
 # Development scripts (local only)
 dev-scripts/
 scripts/
+# Never commit real environment files
+.env
+.env.local
+.env.*.local
+.env.test
+.env.production
+!.env.example
